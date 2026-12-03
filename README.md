@@ -46,7 +46,7 @@ Expected output of `table1.py` (Python 3.11, NumPy 2.4.2; the last digits may va
  100    0.0e+00    3.2e-31    1.8e-16
 ```
 
-Stage timings at $n=100$ on an Apple M2 Pro: building $W_m$ about 18 ms, the Takagi decomposition about 7 ms, and forming $U_m$ less than 1 ms.
+Stage timings at $n=100$ on an Apple M2 Pro: building $W_m$ about 20 ms, the Takagi decomposition about 7 ms, and forming $U_m$ less than 1 ms.
 
 ## Note
 
