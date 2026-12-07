@@ -54,7 +54,7 @@ def takagi(C):
 def optimal_W(sigma, eps=1e-12):
     """Unitary W_m that attains B_min for the diagonal input diag(sigma).
 
-    sigma must be sorted, sigma_1 >= ... >= sigma_n >= 0 (Sec. V and Appendix C).
+    sigma must be sorted, sigma_1 >= ... >= sigma_n >= 0 (Sec. V and Appendix D).
     """
     sigma = np.asarray(sigma, dtype=float)
     n = len(sigma)

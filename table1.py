@@ -16,7 +16,7 @@ def table_row(sigma, rng):
     d = np.diag(Um @ C @ Um.T)
     Bmin = min_bunching(sigma)
     err = abs(np.sum(np.abs(d) ** 2) - Bmin)
-    Delta = np.max(np.abs(np.abs(d) - spectral_deficit(sigma) / n))   # Eq. (68)
+    Delta = np.max(np.abs(np.abs(d) - spectral_deficit(sigma) / n))   # Eq. (73)
     return Bmin, err, Delta
 
 
